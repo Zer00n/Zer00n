@@ -105,7 +105,7 @@ $ whoami
 <p align="center">
   <a href="https://github.com/Zer00n"><img src="https://img.shields.io/badge/GitHub-Zer00n-0A0C0D?style=flat-square&logo=github&logoColor=7CFFB2&labelColor=0A0C0D" alt="GitHub"></a>
   <!-- TODO: 替换为你的邮箱 / replace with your email -->
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-you%40example.com-0A0C0D?style=flat-square&logo=maildotru&logoColor=7CFFB2&labelColor=0A0C0D" alt="Email"></a>
+  <a href="mailto:qingfengmy@gmail.com"><img src="https://img.shields.io/badge/Email-you%40example.com-0A0C0D?style=flat-square&logo=maildotru&logoColor=7CFFB2&labelColor=0A0C0D" alt="Email"></a>
 </p>
 
 <p align="center"><sub><code>EOF · 0x1C58B6D</code></sub></p>
