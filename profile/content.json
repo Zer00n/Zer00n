@@ -1,0 +1,74 @@
+{
+  "user": "Zer00n",
+  "email": "qingfengmy@gmail.com",
+  "tagline": {
+    "zh": "只展示能被验证的。",
+    "en": "ONLY WHAT CAN BE VERIFIED IS SHOWN."
+  },
+  "discipline": {
+    "zh": "安全工程",
+    "en": "SECURITY ENGINEERING",
+    "right": "THREAT INTEL · CMDB · AI AGENTS"
+  },
+  "whoami": [
+    {"key": "name", "zh": "Zer00n"},
+    {"key": "role", "zh": "安全工程 · Security Engineering"},
+    {"key": "focus", "zh": "威胁情报 / 资产管理 / AI Agent 工程化", "en": "Threat intel / Asset management / Agent engineering"},
+    {"key": "rule", "zh": "凡是能被验证的交给模型，不能被验证的交给代码。", "en": "Let models read and explain; let code do anything that must be correct."}
+  ],
+  "stack": [
+    {"slug": "python", "label": "Python"},
+    {"slug": "fastapi", "label": "FastAPI"},
+    {"slug": "dotnet", "label": ".NET"},
+    {"slug": "typescript", "label": "TypeScript"},
+    {"slug": "vuedotjs", "label": "Vue"},
+    {"slug": "react", "label": "React"},
+    {"slug": "astro", "label": "Astro"},
+    {"slug": "sqlite", "label": "SQLite"},
+    {"slug": "kalilinux", "label": "Kali"},
+    {"slug": "cloudflare", "label": "Cloudflare"},
+    {"slug": "anthropic", "label": "Claude"},
+    {"slug": "modelcontextprotocol", "label": "MCP"}
+  ],
+  "featured": [
+    {
+      "repo": "z-cmdb",
+      "zh": "准确性优先、零门槛的轻量级 CMDB，nmap 扫描结果直接入库。",
+      "en": "Accuracy-first, zero-barrier CMDB for small teams.",
+      "tags": ["Python", "FastAPI", "Vue 3", "SQLite"]
+    },
+    {
+      "repo": "threat-intel-agent",
+      "zh": "多 Agent 协同的威胁情报调研平台，一键生成结构化报告。",
+      "en": "Multi-agent threat intelligence research for SOC analysts.",
+      "tags": ["CVE", "KEV", "EPSS", "Agents"]
+    }
+  ],
+  "projects": [
+    {
+      "repo": "system-resource-viewer",
+      "zh": "你离开时，电脑在忙什么。",
+      "en": "What your PC does while you're away.",
+      "tags": ["C#", "ETW", "Sysmon"]
+    },
+    {
+      "repo": "policybook",
+      "zh": "家庭保单管理，每条引用都过子串校验。",
+      "en": "Insurance ledger, verified citations.",
+      "tags": ["LLM", "On-prem"]
+    },
+    {
+      "repo": "hsr-lore",
+      "zh": "「崩坏：星穹铁道」世界观考据站。",
+      "en": "Star Rail lore, every claim cited.",
+      "tags": ["Astro", "React"]
+    },
+    {
+      "repo": "Novel2025",
+      "zh": "本地小说管理与阅读，适合部署在 NAS。",
+      "en": "Self-hosted reader for local novels.",
+      "tags": ["NAS", "Self-hosted"]
+    }
+  ],
+  "exclude_languages": ["HTML", "CSS", "SCSS", "Batchfile", "Mako", "Dockerfile"]
+}

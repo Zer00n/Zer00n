@@ -1,0 +1,7 @@
+dist/
+_preview*
+_shots/
+_scripts/
+profile/.cache/
+profile/icons/
+__pycache__/

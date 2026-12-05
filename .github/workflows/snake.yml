@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Build profile tiles and contribution snake
 
 on:
   schedule:
@@ -11,9 +11,26 @@ permissions:
   contents: write
 
 jobs:
-  snake:
+  build:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install fontTools and the CJK font
+        run: |
+          pip install fonttools==4.*
+          curl -sSL -o /tmp/NotoSansSC.ttf "https://github.com/google/fonts/raw/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf"
+
+      - name: Build bento tiles
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CJK_FONT: /tmp/NotoSansSC.ttf
+        run: python profile/build.py --out dist
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -21,6 +38,7 @@ jobs:
             dist/snake-dark.svg?palette=github-dark&color_snake=#7CFFB2&color_dots=#161B19,#1E3A2C,#2F6B4A,#4FB585,#7CFFB2&color_background=#0A0C0D
             dist/snake-light.svg?color_snake=#0A0C0D&color_dots=#EBEDF0,#C6E9D5,#8FD3AE,#4FB585,#1F7A4F
 
+      # Replaces the whole output branch with dist/: tiles and snake must be built in the same run.
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
